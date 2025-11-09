@@ -1,0 +1,58 @@
+body {
+    background-image: url("images/dessert\ image.jfif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+
+}
+
+h1, p {
+    text-align: center;
+    color: white;
+    font-family: 'Arial', sans-serif;
+
+}
+
+.dessert{
+    width: 200px;
+    height: 200px;
+    border-radius: 15px;
+    margin: 20px auto;
+    display: block;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: rgb(255, 255, 255);
+}
+#color-1 {
+    color: brown;
+}
+
+.border{
+    container-type: inherit;
+    margin: 0 300px 0 300px;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+}
+
+.main {
+    text-align: center;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    margin-top: 30px;
+
+}
+.about {
+    margin: 20px auto;
+    width: 300px;
+    box-sizing: border-box;
+    background-color: burlywood;
+    padding: 10px;
+    border-radius: 10px;
+    opacity: 0.8;
+    font-family: 'Arial', sans-serif;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+    color: darkgrey;
+}
